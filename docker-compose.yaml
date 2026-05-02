@@ -1,0 +1,13 @@
+services:
+  go-backend:
+    image: golang:1.26
+    volumes:
+      - .:/app
+    ports:
+      - 8080:8080  
+    tty: true
+  react-frontend:
+    image: node:lts
+    tty: true
+    volumes:
+      - .:/app
