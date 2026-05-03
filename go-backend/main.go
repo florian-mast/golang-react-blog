@@ -21,6 +21,7 @@ var posts = []post{
 
 // getPosts - list of all postss as JSON.
 func getPosts(c *gin.Context) {
+    c.Writer.Header().Set("Access-Control-Allow-Origin", "*")
     c.IndentedJSON(http.StatusOK, posts)
 }
 
