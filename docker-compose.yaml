@@ -2,7 +2,7 @@ services:
   go-backend:
     image: golang:1.26
     volumes:
-      - .:/app
+      - ./go-backend:/app
     ports:
       - 8080:8080  
     tty: true
@@ -11,3 +11,5 @@ services:
     tty: true
     volumes:
       - .:/app
+    ports:
+      - 3000:3000  
