@@ -38,6 +38,7 @@ const PostDetail = () => {
     <div>
       <h2>{post.title}</h2>
       <p>{post.content}</p>
+      <p><i>{post.publishedDate}</i></p>
     </div>
   );
 };

@@ -10,14 +10,19 @@ type post struct {
     ID     string  `json:"id"`
     Title  string  `json:"title"`
     Content  string `json:"content"`
+    Excerpt string `json:"excerpt"`
     PublishedDate string `json:"publishedDate"`
 }
 
 var posts = []post{
-    {ID: "1", Title: "Blue Train", Content: "John Coltrane", PublishedDate: "04.05.2026"},
-    {ID: "2", Title: "Jeru", Content: "Gerry Mulligan", PublishedDate: "02.04.2026"},
-    {ID: "3", Title: "Sarah Vaughan and Clifford Brown", Content: "Sarah Vaughan", PublishedDate: "23.04.2026"},
+    {ID: "1", Title: "Breaking news", Excerpt: "Suspendisse suscipit maximus mauris",
+    Content: "Suspendisse suscipit maximus mauris. Curabitur commodo pretium eleifend. Nulla facilisi. Quisque nec ante diam. Integer a augue auctor lacus porta tincidunt eu a lacus. Cras a condimentum massa, commodo commodo dolor. Nulla non vulputate tellus. Suspendisse potenti. Sed pellentesque lacus nec viverra euismod. Duis id tempus eros. Praesent suscipit ipsum ut sodales dapibus. Curabitur fermentum tortor non felis ornare interdum. Duis vel tempor arcu. Aliquam vulputate gravida imperdiet.",
+    PublishedDate: "04.05.2026"},
+    {ID: "2", Title: "You will not believe this", Excerpt: "Aliquam erat volutpat", Content: "Aliquam erat volutpat. Cras sit amet lacinia eros. Nullam lacus tortor, sollicitudin quis ullamcorper a, tincidunt ac turpis. Curabitur cursus velit sit amet neque feugiat efficitur. Mauris orci massa, semper sit amet arcu vitae, dapibus laoreet justo. Aenean rutrum lacinia laoreet. Proin dapibus accumsan posuere. Nulla a consectetur lorem. Sed vel volutpat diam, quis lobortis mi. Maecenas euismod ex neque, id ullamcorper ex lobortis nec. Duis eget tincidunt lectus, et volutpat nisl. Morbi vitae tortor vel libero tristique euismod. Proin ullamcorper lobortis mauris, a pharetra sem rutrum eget. Proin accumsan, lorem eu faucibus finibus, quam neque varius nunc, id sollicitudin libero sem vitae tellus. ", PublishedDate: "02.04.2026"},
+    {ID: "3", Title: "Absolutely Surprising", Excerpt: "Duis mi arcu, sollicitudin ac ante", Content: "Duis mi arcu, sollicitudin ac ante sed, bibendum tempor sapien. Nunc sit amet sagittis magna. Integer mollis diam in ultricies pharetra. Nunc porttitor, augue et tincidunt pretium, odio purus commodo augue, sit amet cursus nibh elit ac felis. Aliquam eget eros ac orci lacinia interdum feugiat quis orci. Nunc in purus iaculis elit scelerisque sollicitudin. Mauris pellentesque pretium purus in condimentum. Aenean cursus ac lorem et pellentesque. Phasellus bibendum augue vitae imperdiet tempor. Integer vitae venenatis ipsum, eu egestas quam. Nulla vitae faucibus ante. Ut tincidunt vehicula fermentum. ", PublishedDate: "23.04.2026"},
 }
+
+
 
 // getPosts - list of all postss as JSON.
 func getPosts(c *gin.Context) {

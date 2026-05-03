@@ -31,8 +31,10 @@ const Home = () => {
       {
       posts.map((post) => (
         <div key={post.id} className="post-preview">
+          <p>{post.publishedDate}</p>
           <h3><Link to={`/post/${post.id}`}>{post.title}</Link></h3>
-          <p>{post.excerpt}</p>
+          <p>{post.excerpt} ...</p>
+          <hr />
         </div>
       ))}
     </div>
